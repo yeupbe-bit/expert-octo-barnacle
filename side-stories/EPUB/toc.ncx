@@ -3,47 +3,51 @@
   <head><meta name="dtb:uid" content="urn:lnreader:anf.net:10"/></head>
   <docTitle><text>Return of the Mount Hua Sect: Side Stories</text></docTitle>
   <navMap>
-    <navPoint id="glossary" playOrder="1">
+    <navPoint id="side-story-intro" playOrder="1">
+      <navLabel><text>SIDE STORY</text></navLabel>
+      <content src="text/side-story-intro.xhtml"/>
+    </navPoint>
+    <navPoint id="glossary" playOrder="2">
       <navLabel><text>Glossary</text></navLabel>
       <content src="text/glossary.xhtml"/>
     </navPoint>
-    <navPoint id="chung-myungs-birthday-1" playOrder="2">
+    <navPoint id="chung-myungs-birthday-1" playOrder="3">
       <navLabel><text>Side Story 1 Chung Myung’s Birthday Chapter 1</text></navLabel>
       <content src="text/chung-myungs-birthday-1.xhtml"/>
     </navPoint>
-    <navPoint id="diary-1" playOrder="3">
+    <navPoint id="diary-1" playOrder="4">
       <navLabel><text>Side Story 2 Diary Chapter 1</text></navLabel>
       <content src="text/diary-1.xhtml"/>
     </navPoint>
-    <navPoint id="encounter-1" playOrder="4">
+    <navPoint id="encounter-1" playOrder="5">
       <navLabel><text>Side Story 3 Encounter Chapter 1</text></navLabel>
       <content src="text/encounter-1.xhtml"/>
     </navPoint>
-    <navPoint id="journey-outside-1" playOrder="5">
+    <navPoint id="journey-outside-1" playOrder="6">
       <navLabel><text>Side Story 4 Journey Outside Chapter 1</text></navLabel>
       <content src="text/journey-outside-1.xhtml"/>
     </navPoint>
-    <navPoint id="leaving-home-1" playOrder="6">
+    <navPoint id="leaving-home-1" playOrder="7">
       <navLabel><text>Side Story 5 Leaving Home Chapter 1</text></navLabel>
       <content src="text/leaving-home-1.xhtml"/>
     </navPoint>
-    <navPoint id="longing-for-blossoms-1" playOrder="7">
+    <navPoint id="longing-for-blossoms-1" playOrder="8">
       <navLabel><text>Side Story 6 Longing for Blossoms Chapter 1</text></navLabel>
       <content src="text/longing-for-blossoms-1.xhtml"/>
     </navPoint>
-    <navPoint id="someones-story-1" playOrder="8">
+    <navPoint id="someones-story-1" playOrder="9">
       <navLabel><text>Side Story 7 Someone’s Story Chapter 1</text></navLabel>
       <content src="text/someones-story-1.xhtml"/>
     </navPoint>
-    <navPoint id="someones-story-2" playOrder="9">
+    <navPoint id="someones-story-2" playOrder="10">
       <navLabel><text>Side Story 7 Someone’s Story Chapter 2</text></navLabel>
       <content src="text/someones-story-2.xhtml"/>
     </navPoint>
-    <navPoint id="someones-story-3" playOrder="10">
+    <navPoint id="someones-story-3" playOrder="11">
       <navLabel><text>Side Story 7 Someone’s Story Chapter 3</text></navLabel>
       <content src="text/someones-story-3.xhtml"/>
     </navPoint>
-    <navPoint id="someones-story-4" playOrder="11">
+    <navPoint id="someones-story-4" playOrder="12">
       <navLabel><text>Side Story 7 Someone’s Story Chapter 4</text></navLabel>
       <content src="text/someones-story-4.xhtml"/>
     </navPoint>

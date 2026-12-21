@@ -5,8 +5,28 @@
     <dc:title>Return of the Mount Hua Sect: Side Stories</dc:title>
     <dc:language>en</dc:language>
     <dc:creator>Biga</dc:creator>
-    <dc:description>Side stories for Return of the Mount Hua Sect, translated by Ellie (maehwasup.com). Support Ellie and her translations!</dc:description>
-    <meta property="dcterms:modified">2026-12-21T11:22:58Z</meta>
+    <dc:description>SIDE STORY
+
+The 13th disciple of the Great Mount Hua Sect.
+
+One of the Greatest Third-Generation Swordsmen. The Plum Blossom Sword Master, Chungmyung.
+
+After slicing the head of the peerless Heavenly Demon, who threw the world into chaos, he slept an eternal sleep on the peak of the Hundred Thousand Great Mountains.
+
+Jumping over a hundred years, he comes back in the body of a child.
+
+But… what? Mount Hua declined? What the hell are you talking about!? It’s only natural to want to live if you’re going broke.
+
+“Decline? Even though I’m here? Who would dare!” Plum blossoms eventually fall.
+
+But when the cold winter passes and spring comes, plum blossoms shall bloom again.
+
+“But I’m gonna die first before Mount Hua gets revived! If you’re gonna go bust, might as well do it right, you bastards!”
+
+The beginning of the Plum Blossom Sword Master, Chungmyung’s solitary struggle to save the thoroughly declining Mount Hua Sect.
+
+Side stories for Return of the Mount Hua Sect, translated by Ellie (maehwasup.com). Support Ellie and her translations!</dc:description>
+    <meta property="dcterms:modified">2026-12-21T12:39:23Z</meta>
   </metadata>
   <manifest>
     <item id="nav" href="nav.xhtml" media-type="application/xhtml+xml" properties="nav"/>
@@ -15,6 +35,7 @@
     <item id="cover-image" href="images/cover.jpg" media-type="image/jpeg" properties="cover-image"/>
     <item id="artwork-1" href="images/artwork-1.png" media-type="image/png"/>
     <item id="artwork-2" href="images/artwork-2.png" media-type="image/png"/>
+    <item id="side-story-intro" href="text/side-story-intro.xhtml" media-type="application/xhtml+xml"/>
     <item id="glossary" href="text/glossary.xhtml" media-type="application/xhtml+xml"/>
     <item id="chung-myungs-birthday-1" href="text/chung-myungs-birthday-1.xhtml" media-type="application/xhtml+xml"/>
     <item id="diary-1" href="text/diary-1.xhtml" media-type="application/xhtml+xml"/>
@@ -28,6 +49,7 @@
     <item id="someones-story-4" href="text/someones-story-4.xhtml" media-type="application/xhtml+xml"/>
   </manifest>
   <spine toc="ncx">
+    <itemref idref="side-story-intro"/>
     <itemref idref="glossary"/>
     <itemref idref="chung-myungs-birthday-1"/>
     <itemref idref="diary-1"/>
