@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<package xmlns="http://www.idpf.org/2007/opf" version="3.0" unique-identifier="book-id" xml:lang="en">
+  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
+    <dc:identifier id="book-id">urn:lnreader:anf.net:10</dc:identifier>
+    <dc:title>Return of the Mount Hua Sect: Side Stories</dc:title>
+    <dc:language>en</dc:language>
+    <dc:creator>Biga</dc:creator>
+    <dc:description>Side stories for Return of the Mount Hua Sect, translated by Ellie (maehwasup.com). Support Ellie and her translations!
+
+All side stories from maehwasup.com are here. They follow the order of the site's side story menu, and each side story starts at Chapter 1.
+
+The glossary from the main story is at the top for easy lookups.</dc:description>
+    <meta property="dcterms:modified">2026-12-21T11:19:51Z</meta>
+  </metadata>
+  <manifest>
+    <item id="nav" href="nav.xhtml" media-type="application/xhtml+xml" properties="nav"/>
+    <item id="ncx" href="toc.ncx" media-type="application/x-dtbncx+xml"/>
+    <item id="styles" href="styles.css" media-type="text/css"/>
+    <item id="cover-image" href="images/cover.png" media-type="image/png" properties="cover-image"/>
+    <item id="artwork-1" href="images/artwork-1.png" media-type="image/png"/>
+    <item id="artwork-2" href="images/artwork-2.png" media-type="image/png"/>
+    <item id="glossary" href="text/glossary.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chung-myungs-birthday-1" href="text/chung-myungs-birthday-1.xhtml" media-type="application/xhtml+xml"/>
+    <item id="diary-1" href="text/diary-1.xhtml" media-type="application/xhtml+xml"/>
+    <item id="encounter-1" href="text/encounter-1.xhtml" media-type="application/xhtml+xml"/>
+    <item id="journey-outside-1" href="text/journey-outside-1.xhtml" media-type="application/xhtml+xml"/>
+    <item id="leaving-home-1" href="text/leaving-home-1.xhtml" media-type="application/xhtml+xml"/>
+    <item id="longing-for-blossoms-1" href="text/longing-for-blossoms-1.xhtml" media-type="application/xhtml+xml"/>
+    <item id="someones-story-1" href="text/someones-story-1.xhtml" media-type="application/xhtml+xml"/>
+    <item id="someones-story-2" href="text/someones-story-2.xhtml" media-type="application/xhtml+xml"/>
+    <item id="someones-story-3" href="text/someones-story-3.xhtml" media-type="application/xhtml+xml"/>
+    <item id="someones-story-4" href="text/someones-story-4.xhtml" media-type="application/xhtml+xml"/>
+  </manifest>
+  <spine toc="ncx">
+    <itemref idref="glossary"/>
+    <itemref idref="chung-myungs-birthday-1"/>
+    <itemref idref="diary-1"/>
+    <itemref idref="encounter-1"/>
+    <itemref idref="journey-outside-1"/>
+    <itemref idref="leaving-home-1"/>
+    <itemref idref="longing-for-blossoms-1"/>
+    <itemref idref="someones-story-1"/>
+    <itemref idref="someones-story-2"/>
+    <itemref idref="someones-story-3"/>
+    <itemref idref="someones-story-4"/>
+  </spine>
+</package>
