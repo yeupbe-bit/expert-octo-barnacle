@@ -8,43 +8,43 @@
       <content src="text/glossary.xhtml"/>
     </navPoint>
     <navPoint id="chung-myungs-birthday-1" playOrder="2">
-      <navLabel><text>Chung Myung’s Birthday: Chapter 1</text></navLabel>
+      <navLabel><text>Side Story 1 Chung Myung’s Birthday Chapter 1</text></navLabel>
       <content src="text/chung-myungs-birthday-1.xhtml"/>
     </navPoint>
     <navPoint id="diary-1" playOrder="3">
-      <navLabel><text>Diary: Chapter 1</text></navLabel>
+      <navLabel><text>Side Story 2 Diary Chapter 1</text></navLabel>
       <content src="text/diary-1.xhtml"/>
     </navPoint>
     <navPoint id="encounter-1" playOrder="4">
-      <navLabel><text>Encounter: Chapter 1</text></navLabel>
+      <navLabel><text>Side Story 3 Encounter Chapter 1</text></navLabel>
       <content src="text/encounter-1.xhtml"/>
     </navPoint>
     <navPoint id="journey-outside-1" playOrder="5">
-      <navLabel><text>Journey Outside: Chapter 1</text></navLabel>
+      <navLabel><text>Side Story 4 Journey Outside Chapter 1</text></navLabel>
       <content src="text/journey-outside-1.xhtml"/>
     </navPoint>
     <navPoint id="leaving-home-1" playOrder="6">
-      <navLabel><text>Leaving Home: Chapter 1</text></navLabel>
+      <navLabel><text>Side Story 5 Leaving Home Chapter 1</text></navLabel>
       <content src="text/leaving-home-1.xhtml"/>
     </navPoint>
     <navPoint id="longing-for-blossoms-1" playOrder="7">
-      <navLabel><text>Longing for Blossoms: Chapter 1</text></navLabel>
+      <navLabel><text>Side Story 6 Longing for Blossoms Chapter 1</text></navLabel>
       <content src="text/longing-for-blossoms-1.xhtml"/>
     </navPoint>
     <navPoint id="someones-story-1" playOrder="8">
-      <navLabel><text>Someone’s Story: Chapter 1</text></navLabel>
+      <navLabel><text>Side Story 7 Someone’s Story Chapter 1</text></navLabel>
       <content src="text/someones-story-1.xhtml"/>
     </navPoint>
     <navPoint id="someones-story-2" playOrder="9">
-      <navLabel><text>Someone’s Story: Chapter 2</text></navLabel>
+      <navLabel><text>Side Story 7 Someone’s Story Chapter 2</text></navLabel>
       <content src="text/someones-story-2.xhtml"/>
     </navPoint>
     <navPoint id="someones-story-3" playOrder="10">
-      <navLabel><text>Someone’s Story: Chapter 3</text></navLabel>
+      <navLabel><text>Side Story 7 Someone’s Story Chapter 3</text></navLabel>
       <content src="text/someones-story-3.xhtml"/>
     </navPoint>
     <navPoint id="someones-story-4" playOrder="11">
-      <navLabel><text>Someone’s Story: Chapter 4</text></navLabel>
+      <navLabel><text>Side Story 7 Someone’s Story Chapter 4</text></navLabel>
       <content src="text/someones-story-4.xhtml"/>
     </navPoint>
   </navMap>
