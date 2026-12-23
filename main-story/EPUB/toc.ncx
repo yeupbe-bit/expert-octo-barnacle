@@ -8059,5 +8059,9 @@
       <navLabel><text>Chapter 2010: Whether It’s Still In Their Hands. (3)</text></navLabel>
       <content src="text/chapter-2012.xhtml"/>
     </navPoint>
+    <navPoint id="chapter-2013" playOrder="2015">
+      <navLabel><text>Chapter 2011: Not bad at all, isn’t it? (1)</text></navLabel>
+      <content src="text/chapter-2013.xhtml"/>
+    </navPoint>
   </navMap>
 </ncx>

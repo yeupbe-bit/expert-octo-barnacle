@@ -2046,6 +2046,7 @@ Chapters 1462 and below are translations from unknown origins, and has been matc
     <item id="chapter-2010" href="text/chapter-2010.xhtml" media-type="application/xhtml+xml"/>
     <item id="chapter-2011" href="text/chapter-2011.xhtml" media-type="application/xhtml+xml"/>
     <item id="chapter-2012" href="text/chapter-2012.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-2013" href="text/chapter-2013.xhtml" media-type="application/xhtml+xml"/>
     <item id="glossary" href="text/glossary.xhtml" media-type="application/xhtml+xml"/>
   </manifest>
   <spine toc="ncx">
@@ -4063,5 +4064,6 @@ Chapters 1462 and below are translations from unknown origins, and has been matc
     <itemref idref="chapter-2010"/>
     <itemref idref="chapter-2011"/>
     <itemref idref="chapter-2012"/>
+    <itemref idref="chapter-2013"/>
   </spine>
 </package>
