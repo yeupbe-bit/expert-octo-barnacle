@@ -1,0 +1,423 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1">
+  <head><meta name="dtb:uid" content="urn:lnreader:anf.net:spinoff"/></head>
+  <docTitle><text>Return of the Mount Hua: Special Spinoff</text></docTitle>
+  <navMap>
+    <navPoint id="glossary" playOrder="1">
+      <navLabel><text>Glossary</text></navLabel>
+      <content src="text/glossary.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-1" playOrder="2">
+      <navLabel><text>Special Spinoff. Chapter 1: Uh, there… (1)</text></navLabel>
+      <content src="text/chapter-1.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-2" playOrder="3">
+      <navLabel><text>Special Spinoff. Chapter 2: Uh, there… (2)</text></navLabel>
+      <content src="text/chapter-2.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-3" playOrder="4">
+      <navLabel><text>Special Spinoff. Chapter 3: Uh, there… (3)</text></navLabel>
+      <content src="text/chapter-3.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-4" playOrder="5">
+      <navLabel><text>Special Spinoff. Chapter 4: Uh, there… (4)</text></navLabel>
+      <content src="text/chapter-4.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-5" playOrder="6">
+      <navLabel><text>Special Spinoff. Chapter 5: Uh, there… (5)</text></navLabel>
+      <content src="text/chapter-5.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-6" playOrder="7">
+      <navLabel><text>Special Spinoff. Chapter 6: This isn’t how this is supposed to go. (1)</text></navLabel>
+      <content src="text/chapter-6.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-7" playOrder="8">
+      <navLabel><text>Special Spinoff. Chapter 7: This isn’t how this is supposed to go. (2)</text></navLabel>
+      <content src="text/chapter-7.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-8" playOrder="9">
+      <navLabel><text>Special Spinoff. Chapter 8: This isn’t how this is supposed to go. (3)</text></navLabel>
+      <content src="text/chapter-8.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-9" playOrder="10">
+      <navLabel><text>Special Spinoff. Chapter 9: This isn’t how this is supposed to go. (4)</text></navLabel>
+      <content src="text/chapter-9.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-10" playOrder="11">
+      <navLabel><text>Special Spinoff. Chapter 10: This isn’t how this is supposed to go. (5)</text></navLabel>
+      <content src="text/chapter-10.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-11" playOrder="12">
+      <navLabel><text>Special Spinoff. Chapter 11: I can’t do this anymore. Truly. (1)</text></navLabel>
+      <content src="text/chapter-11.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-12" playOrder="13">
+      <navLabel><text>Special Spinoff. Chapter 12: I can’t do this anymore. Truly. (2)</text></navLabel>
+      <content src="text/chapter-12.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-13" playOrder="14">
+      <navLabel><text>Special Spinoff. Chapter 13: I can’t do this anymore. Truly. (3)</text></navLabel>
+      <content src="text/chapter-13.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-14" playOrder="15">
+      <navLabel><text>Special Spinoff. Chapter 14: I can’t do this anymore. Truly. (4)</text></navLabel>
+      <content src="text/chapter-14.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-15" playOrder="16">
+      <navLabel><text>Special Spinoff. Chapter 15: I can’t do this anymore. Truly. (5)</text></navLabel>
+      <content src="text/chapter-15.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-16" playOrder="17">
+      <navLabel><text>Special Spinoff. Chapter 16: There is no way, right? (1)</text></navLabel>
+      <content src="text/chapter-16.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-17" playOrder="18">
+      <navLabel><text>Special Spinoff. Chapter 17: There is no way, right? (2)</text></navLabel>
+      <content src="text/chapter-17.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-18" playOrder="19">
+      <navLabel><text>Special Spinoff. Chapter 18: There is no way, right? (3)</text></navLabel>
+      <content src="text/chapter-18.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-19" playOrder="20">
+      <navLabel><text>Special Spinoff. Chapter 19: There is no way, right? (4)</text></navLabel>
+      <content src="text/chapter-19.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-20" playOrder="21">
+      <navLabel><text>Special Spinoff. Chapter 20: There is no way, right? (5)</text></navLabel>
+      <content src="text/chapter-20.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-21" playOrder="22">
+      <navLabel><text>Special Spinoff. Chapter 21: Ready to be taken out? (1)</text></navLabel>
+      <content src="text/chapter-21.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-22" playOrder="23">
+      <navLabel><text>Special Spinoff. Chapter 22: Ready to be taken out? (2)</text></navLabel>
+      <content src="text/chapter-22.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-23" playOrder="24">
+      <navLabel><text>Special Spinoff. Chapter 23: Ready to be taken out? (3)</text></navLabel>
+      <content src="text/chapter-23.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-24" playOrder="25">
+      <navLabel><text>Special Spinoff. Chapter 24: Ready to be taken out? (4)</text></navLabel>
+      <content src="text/chapter-24.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-25" playOrder="26">
+      <navLabel><text>Special Spinoff. Chapter 25: Ready to be taken out? (5)</text></navLabel>
+      <content src="text/chapter-25.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-26" playOrder="27">
+      <navLabel><text>Special Spinoff. Chapter 26: Then do it. And don’t waver. (1)</text></navLabel>
+      <content src="text/chapter-26.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-27" playOrder="28">
+      <navLabel><text>Special Spinoff. Chapter 27: Then do it. And don’t waver. (2)</text></navLabel>
+      <content src="text/chapter-27.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-28" playOrder="29">
+      <navLabel><text>Special Spinoff. Chapter 28: Then do it. And don’t waver. (3)</text></navLabel>
+      <content src="text/chapter-28.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-29" playOrder="30">
+      <navLabel><text>Special Spinoff. Chapter 29: Then do it. And don’t waver. (4)</text></navLabel>
+      <content src="text/chapter-29.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-30" playOrder="31">
+      <navLabel><text>Special Spinoff. Chapter 30: Then do it. And don’t waver. (5)</text></navLabel>
+      <content src="text/chapter-30.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-31" playOrder="32">
+      <navLabel><text>Special Spinoff. Chapter 31: Then there is only one way. (1)</text></navLabel>
+      <content src="text/chapter-31.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-32" playOrder="33">
+      <navLabel><text>Special Spinoff. Chapter 32: Then there is only one way. (2)</text></navLabel>
+      <content src="text/chapter-32.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-33" playOrder="34">
+      <navLabel><text>Special Spinoff. Chapter 33: Then there is only one way. (3)</text></navLabel>
+      <content src="text/chapter-33.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-34" playOrder="35">
+      <navLabel><text>Special Spinoff. Chapter 34: Then there is only one way. (4)</text></navLabel>
+      <content src="text/chapter-34.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-35" playOrder="36">
+      <navLabel><text>Special Spinoff. Chapter 35: Then there is only one way. (5)</text></navLabel>
+      <content src="text/chapter-35.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-36" playOrder="37">
+      <navLabel><text>Special Spinoff. Chapter 36: Well, it’s nothing much. (1)</text></navLabel>
+      <content src="text/chapter-36.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-37" playOrder="38">
+      <navLabel><text>Special Spinoff. Chapter 37: Well, it’s nothing much. (2)</text></navLabel>
+      <content src="text/chapter-37.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-38" playOrder="39">
+      <navLabel><text>Special Spinoff. Chapter 38: Well, it’s nothing much. (3)</text></navLabel>
+      <content src="text/chapter-38.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-39" playOrder="40">
+      <navLabel><text>Special Spinoff. Chapter 39: Well, it’s nothing much. (4)</text></navLabel>
+      <content src="text/chapter-39.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-40" playOrder="41">
+      <navLabel><text>Special Spinoff. Chapter 40: Well, it’s nothing much. (5)</text></navLabel>
+      <content src="text/chapter-40.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-41" playOrder="42">
+      <navLabel><text>Special Spinoff. Chapter 41: Go ahead and prove it. (1)</text></navLabel>
+      <content src="text/chapter-41.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-42" playOrder="43">
+      <navLabel><text>Special Spinoff. Chapter 42: Go ahead and prove it. (2)</text></navLabel>
+      <content src="text/chapter-42.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-43" playOrder="44">
+      <navLabel><text>Special Spinoff. Chapter 43: Go ahead and prove it. (3)</text></navLabel>
+      <content src="text/chapter-43.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-44" playOrder="45">
+      <navLabel><text>Special Spinoff. Chapter 44: Go ahead and prove it. (4)</text></navLabel>
+      <content src="text/chapter-44.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-45" playOrder="46">
+      <navLabel><text>Special Spinoff. Chapter 45: Go ahead and prove it. (5)</text></navLabel>
+      <content src="text/chapter-45.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-46" playOrder="47">
+      <navLabel><text>Special Spinoff. Chapter 46: I have absolutely no idea what’s going on. (1)</text></navLabel>
+      <content src="text/chapter-46.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-47" playOrder="48">
+      <navLabel><text>Special Spinoff. Chapter 47: I have absolutely no idea what’s going on. (2)</text></navLabel>
+      <content src="text/chapter-47.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-48" playOrder="49">
+      <navLabel><text>Special Spinoff. Chapter 48: I have absolutely no idea what’s going on. (3)</text></navLabel>
+      <content src="text/chapter-48.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-49" playOrder="50">
+      <navLabel><text>Special Spinoff. Chapter 49: I have absolutely no idea what’s going on. (4)</text></navLabel>
+      <content src="text/chapter-49.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-50" playOrder="51">
+      <navLabel><text>Special Spinoff. Chapter 50: I have absolutely no idea what’s going on. (5)</text></navLabel>
+      <content src="text/chapter-50.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-51" playOrder="52">
+      <navLabel><text>Special Spinoff. Chapter 51: Why are you so surprised? (1)</text></navLabel>
+      <content src="text/chapter-51.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-52" playOrder="53">
+      <navLabel><text>Special Spinoff. Chapter 52: Why are you so surprised? (2)</text></navLabel>
+      <content src="text/chapter-52.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-53" playOrder="54">
+      <navLabel><text>Special Spinoff. Chapter 53: Why are you so surprised? (3)</text></navLabel>
+      <content src="text/chapter-53.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-54" playOrder="55">
+      <navLabel><text>Special Spinoff. Chapter 54: Why are you so surprised? (4)</text></navLabel>
+      <content src="text/chapter-54.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-55" playOrder="56">
+      <navLabel><text>Special Spinoff. Chapter 55: Why are you so surprised? (5)</text></navLabel>
+      <content src="text/chapter-55.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-56" playOrder="57">
+      <navLabel><text>Special Spinoff. Chapter 56: How far are you willing to go?</text></navLabel>
+      <content src="text/chapter-56.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-57" playOrder="58">
+      <navLabel><text>Special Spinoff. Chapter 57 (Hiatus): How far are you willing to go? (2)</text></navLabel>
+      <content src="text/chapter-57.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-58" playOrder="59">
+      <navLabel><text>Special Spinoff. Chapter 58: How far are you willing to go? (3)</text></navLabel>
+      <content src="text/chapter-58.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-59" playOrder="60">
+      <navLabel><text>Special Spinoff. Chapter 59: How far are you willing to go? (4)</text></navLabel>
+      <content src="text/chapter-59.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-60" playOrder="61">
+      <navLabel><text>Special Spinoff. Chapter 60: How far are you willing to go? (5)</text></navLabel>
+      <content src="text/chapter-60.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-61" playOrder="62">
+      <navLabel><text>Special Spinoff. Chapter 61: You’ll find out soon enough. (1)</text></navLabel>
+      <content src="text/chapter-61.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-62" playOrder="63">
+      <navLabel><text>Special Spinoff. Chapter 62: You’ll find out soon enough. (2)</text></navLabel>
+      <content src="text/chapter-62.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-63" playOrder="64">
+      <navLabel><text>Special Spinoff. Chapter 63: You’ll find out soon enough. (3)</text></navLabel>
+      <content src="text/chapter-63.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-64" playOrder="65">
+      <navLabel><text>Special Spinoff. Chapter 64: You’ll find out soon enough. (4)</text></navLabel>
+      <content src="text/chapter-64.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-65" playOrder="66">
+      <navLabel><text>Special Spinoff. Chapter 65: You’ll find out soon enough. (5)</text></navLabel>
+      <content src="text/chapter-65.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-66" playOrder="67">
+      <navLabel><text>Special Spinoff. Chapter 66: I wish they would all just die. (1)</text></navLabel>
+      <content src="text/chapter-66.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-67" playOrder="68">
+      <navLabel><text>Special Spinoff. Chapter 67: I wish they would all just die. (2)</text></navLabel>
+      <content src="text/chapter-67.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-68" playOrder="69">
+      <navLabel><text>Special Spinoff. Chapter 68: I wish they would all just die. (3)</text></navLabel>
+      <content src="text/chapter-68.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-69" playOrder="70">
+      <navLabel><text>Special Spinoff. Chapter 69: I wish they would all just die. (4)</text></navLabel>
+      <content src="text/chapter-69.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-70" playOrder="71">
+      <navLabel><text>Special Spinoff. Chapter 70: I wish they would all just die. (5)</text></navLabel>
+      <content src="text/chapter-70.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-71" playOrder="72">
+      <navLabel><text>Special Spinoff. Chapter 71: It’s not like I’m doing it for you. (1)</text></navLabel>
+      <content src="text/chapter-71.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-72" playOrder="73">
+      <navLabel><text>Special Spinoff. Chapter 72: It’s not like I’m doing it for you. (2)</text></navLabel>
+      <content src="text/chapter-72.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-73" playOrder="74">
+      <navLabel><text>Special Spinoff. Chapter 73: It’s not like I’m doing it for you. (3)</text></navLabel>
+      <content src="text/chapter-73.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-74" playOrder="75">
+      <navLabel><text>Special Spinoff. Chapter 74: It’s not like I’m doing it for you. (4)</text></navLabel>
+      <content src="text/chapter-74.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-75" playOrder="76">
+      <navLabel><text>Special Spinoff. Chapter 75: It’s not like I’m doing it for you. (5)</text></navLabel>
+      <content src="text/chapter-75.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-76" playOrder="77">
+      <navLabel><text>Special Spinoff. Chapter 76: What the hell are you up to? (1)</text></navLabel>
+      <content src="text/chapter-76.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-77" playOrder="78">
+      <navLabel><text>Special Spinoff. Chapter 77: What the hell are you up to? (2)</text></navLabel>
+      <content src="text/chapter-77.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-78" playOrder="79">
+      <navLabel><text>Special Spinoff. Chapter 78: What the hell are you up to? (3)</text></navLabel>
+      <content src="text/chapter-78.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-79" playOrder="80">
+      <navLabel><text>Special Spinoff. Chapter 79: What the hell are you up to? (4)</text></navLabel>
+      <content src="text/chapter-79.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-80" playOrder="81">
+      <navLabel><text>Special Spinoff. Chapter 80: What the hell are you up to? (5)</text></navLabel>
+      <content src="text/chapter-80.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-81" playOrder="82">
+      <navLabel><text>Special Spinoff. Chapter 81: Why does it always turn out like this?! (1)</text></navLabel>
+      <content src="text/chapter-81.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-82" playOrder="83">
+      <navLabel><text>Special Spinoff. Chapter 82: Why does it always turn out like this?! (2)</text></navLabel>
+      <content src="text/chapter-82.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-83" playOrder="84">
+      <navLabel><text>Special Spinoff. Chapter 83: Why does it always turn out like this?! (3)</text></navLabel>
+      <content src="text/chapter-83.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-84" playOrder="85">
+      <navLabel><text>Special Spinoff. Chapter 84: Why does it always turn out like this?! (4)</text></navLabel>
+      <content src="text/chapter-84.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-85" playOrder="86">
+      <navLabel><text>Special Spinoff. Chapter 85: Why does it always turn out like this?! (5)</text></navLabel>
+      <content src="text/chapter-85.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-86" playOrder="87">
+      <navLabel><text>Special Spinoff. Chapter 86: That won’t be a particularly good choice either. (1)</text></navLabel>
+      <content src="text/chapter-86.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-87" playOrder="88">
+      <navLabel><text>Special Spinoff. Chapter 87: That won’t be a particularly good choice either. (2)</text></navLabel>
+      <content src="text/chapter-87.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-88" playOrder="89">
+      <navLabel><text>Special Spinoff. Chapter 88: That won’t be a particularly good choice either. (3)</text></navLabel>
+      <content src="text/chapter-88.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-89" playOrder="90">
+      <navLabel><text>Special Spinoff. Chapter 89: That won’t be a particularly good choice either. (4)</text></navLabel>
+      <content src="text/chapter-89.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-90" playOrder="91">
+      <navLabel><text>Special Spinoff. Chapter 90: That won’t be a particularly good choice either. (5)</text></navLabel>
+      <content src="text/chapter-90.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-91" playOrder="92">
+      <navLabel><text>Special Spinoff. Chapter 91: Well, well. Looks like the real deal has finally arrived. (1)</text></navLabel>
+      <content src="text/chapter-91.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-92" playOrder="93">
+      <navLabel><text>Special Spinoff. Chapter 92: Well, well. Looks like the real deal has finally arrived. (2)</text></navLabel>
+      <content src="text/chapter-92.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-93" playOrder="94">
+      <navLabel><text>Special Spinoff. Chapter 93: Well, well. Looks like the real deal has finally arrived. (3)</text></navLabel>
+      <content src="text/chapter-93.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-94" playOrder="95">
+      <navLabel><text>Special Spinoff. Chapter 94: Well, well. Looks like the real deal has finally arrived. (4)</text></navLabel>
+      <content src="text/chapter-94.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-95" playOrder="96">
+      <navLabel><text>Special Spinoff. Chapter 95: Well, well. Looks like the real deal has finally arrived. (5)</text></navLabel>
+      <content src="text/chapter-95.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-96" playOrder="97">
+      <navLabel><text>Special Spinoff. Chapter 96: It reeks of the battlefield. (1)</text></navLabel>
+      <content src="text/chapter-96.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-97" playOrder="98">
+      <navLabel><text>Special Spinoff. Chapter 97: It reeks of the battlefield. (2)</text></navLabel>
+      <content src="text/chapter-97.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-98" playOrder="99">
+      <navLabel><text>Special Spinoff. Chapter 98: It reeks of the battlefield. (3)</text></navLabel>
+      <content src="text/chapter-98.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-99" playOrder="100">
+      <navLabel><text>Special Spinoff. Chapter 99: It reeks of the battlefield. (4)</text></navLabel>
+      <content src="text/chapter-99.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-100" playOrder="101">
+      <navLabel><text>Special Spinoff. Chapter 100: It reeks of the battlefield. (5)</text></navLabel>
+      <content src="text/chapter-100.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-101" playOrder="102">
+      <navLabel><text>Special Spinoff. Chapter 101: That’s truly impressive. (1)</text></navLabel>
+      <content src="text/chapter-101.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-102" playOrder="103">
+      <navLabel><text>Special Spinoff. Chapter 102: That’s truly impressive. (2)</text></navLabel>
+      <content src="text/chapter-102.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter-103" playOrder="104">
+      <navLabel><text>Special Spinoff. Chapter 103: That’s truly impressive. (3)</text></navLabel>
+      <content src="text/chapter-103.xhtml"/>
+    </navPoint>
+  </navMap>
+</ncx>

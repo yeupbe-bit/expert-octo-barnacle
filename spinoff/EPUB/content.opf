@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<package xmlns="http://www.idpf.org/2007/opf" version="3.0" unique-identifier="book-id" xml:lang="en">
+  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
+    <dc:identifier id="book-id">urn:lnreader:anf.net:spinoff</dc:identifier>
+    <dc:title>Return of the Mount Hua: Special Spinoff</dc:title>
+    <dc:language>en</dc:language>
+    <dc:creator>Biga</dc:creator>
+    <dc:description>SPECIAL SPINOFF
+
+The 13th disciple of the Great Mount Hua Sect.
+
+One of the Greatest Third-Generation Swordsmen. The Plum Blossom Sword Master, Chungmyung.
+
+After slicing the head of the peerless Heavenly Demon, who threw the world into chaos, he slept an eternal sleep on the peak of the Hundred Thousand Great Mountains.
+
+Jumping over a hundred years, he comes back in the body of a child.
+
+But… what? Mount Hua declined? What the hell are you talking about!? It’s only natural to want to live if you’re going broke.
+
+“Decline? Even though I’m here? Who would dare!” Plum blossoms eventually fall.
+
+But when the cold winter passes and spring comes, plum blossoms shall bloom again.
+
+“But I’m gonna die first before Mount Hua gets revived! If you’re gonna go bust, might as well do it right, you bastards!”
+
+The beginning of the Plum Blossom Sword Master, Chungmyung’s solitary struggle to save the thoroughly declining Mount Hua Sect.
+
+Chapters 1463 to 2010 were scraped from maehwasup.com (Ellie's translations), make sure to support her for human translations!
+
+Chapters 1462 and below are translations from unknown origins, and has been matched with Ellie's Glossary from maehwasup.com/glossary or the first chapter of the novel in your reader app.
+
+Special spinoff for Return of the Mount Hua Sect, translated by Ellie (maehwasup.com). Support Ellie and her translations!</dc:description>
+    <meta property="dcterms:modified">2026-12-24T00:00:00Z</meta>
+  </metadata>
+  <manifest>
+    <item id="nav" href="nav.xhtml" media-type="application/xhtml+xml" properties="nav"/>
+    <item id="ncx" href="toc.ncx" media-type="application/x-dtbncx+xml"/>
+    <item id="styles" href="styles.css" media-type="text/css"/>
+    <item id="cover-image" href="images/cover.jpg" media-type="image/jpeg" properties="cover-image"/>
+    <item id="glossary" href="text/glossary.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-1" href="text/chapter-1.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-2" href="text/chapter-2.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-3" href="text/chapter-3.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-4" href="text/chapter-4.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-5" href="text/chapter-5.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-6" href="text/chapter-6.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-7" href="text/chapter-7.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-8" href="text/chapter-8.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-9" href="text/chapter-9.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-10" href="text/chapter-10.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-11" href="text/chapter-11.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-12" href="text/chapter-12.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-13" href="text/chapter-13.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-14" href="text/chapter-14.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-15" href="text/chapter-15.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-16" href="text/chapter-16.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-17" href="text/chapter-17.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-18" href="text/chapter-18.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-19" href="text/chapter-19.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-20" href="text/chapter-20.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-21" href="text/chapter-21.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-22" href="text/chapter-22.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-23" href="text/chapter-23.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-24" href="text/chapter-24.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-25" href="text/chapter-25.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-26" href="text/chapter-26.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-27" href="text/chapter-27.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-28" href="text/chapter-28.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-29" href="text/chapter-29.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-30" href="text/chapter-30.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-31" href="text/chapter-31.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-32" href="text/chapter-32.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-33" href="text/chapter-33.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-34" href="text/chapter-34.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-35" href="text/chapter-35.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-36" href="text/chapter-36.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-37" href="text/chapter-37.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-38" href="text/chapter-38.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-39" href="text/chapter-39.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-40" href="text/chapter-40.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-41" href="text/chapter-41.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-42" href="text/chapter-42.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-43" href="text/chapter-43.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-44" href="text/chapter-44.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-45" href="text/chapter-45.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-46" href="text/chapter-46.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-47" href="text/chapter-47.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-48" href="text/chapter-48.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-49" href="text/chapter-49.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-50" href="text/chapter-50.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-51" href="text/chapter-51.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-52" href="text/chapter-52.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-53" href="text/chapter-53.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-54" href="text/chapter-54.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-55" href="text/chapter-55.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-56" href="text/chapter-56.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-57" href="text/chapter-57.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-58" href="text/chapter-58.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-59" href="text/chapter-59.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-60" href="text/chapter-60.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-61" href="text/chapter-61.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-62" href="text/chapter-62.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-63" href="text/chapter-63.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-64" href="text/chapter-64.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-65" href="text/chapter-65.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-66" href="text/chapter-66.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-67" href="text/chapter-67.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-68" href="text/chapter-68.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-69" href="text/chapter-69.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-70" href="text/chapter-70.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-71" href="text/chapter-71.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-72" href="text/chapter-72.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-73" href="text/chapter-73.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-74" href="text/chapter-74.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-75" href="text/chapter-75.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-76" href="text/chapter-76.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-77" href="text/chapter-77.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-78" href="text/chapter-78.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-79" href="text/chapter-79.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-80" href="text/chapter-80.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-81" href="text/chapter-81.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-82" href="text/chapter-82.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-83" href="text/chapter-83.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-84" href="text/chapter-84.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-85" href="text/chapter-85.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-86" href="text/chapter-86.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-87" href="text/chapter-87.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-88" href="text/chapter-88.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-89" href="text/chapter-89.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-90" href="text/chapter-90.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-91" href="text/chapter-91.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-92" href="text/chapter-92.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-93" href="text/chapter-93.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-94" href="text/chapter-94.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-95" href="text/chapter-95.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-96" href="text/chapter-96.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-97" href="text/chapter-97.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-98" href="text/chapter-98.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-99" href="text/chapter-99.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-100" href="text/chapter-100.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-101" href="text/chapter-101.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-102" href="text/chapter-102.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-103" href="text/chapter-103.xhtml" media-type="application/xhtml+xml"/>
+  </manifest>
+  <spine toc="ncx">
+    <itemref idref="glossary"/>
+    <itemref idref="chapter-1"/>
+    <itemref idref="chapter-2"/>
+    <itemref idref="chapter-3"/>
+    <itemref idref="chapter-4"/>
+    <itemref idref="chapter-5"/>
+    <itemref idref="chapter-6"/>
+    <itemref idref="chapter-7"/>
+    <itemref idref="chapter-8"/>
+    <itemref idref="chapter-9"/>
+    <itemref idref="chapter-10"/>
+    <itemref idref="chapter-11"/>
+    <itemref idref="chapter-12"/>
+    <itemref idref="chapter-13"/>
+    <itemref idref="chapter-14"/>
+    <itemref idref="chapter-15"/>
+    <itemref idref="chapter-16"/>
+    <itemref idref="chapter-17"/>
+    <itemref idref="chapter-18"/>
+    <itemref idref="chapter-19"/>
+    <itemref idref="chapter-20"/>
+    <itemref idref="chapter-21"/>
+    <itemref idref="chapter-22"/>
+    <itemref idref="chapter-23"/>
+    <itemref idref="chapter-24"/>
+    <itemref idref="chapter-25"/>
+    <itemref idref="chapter-26"/>
+    <itemref idref="chapter-27"/>
+    <itemref idref="chapter-28"/>
+    <itemref idref="chapter-29"/>
+    <itemref idref="chapter-30"/>
+    <itemref idref="chapter-31"/>
+    <itemref idref="chapter-32"/>
+    <itemref idref="chapter-33"/>
+    <itemref idref="chapter-34"/>
+    <itemref idref="chapter-35"/>
+    <itemref idref="chapter-36"/>
+    <itemref idref="chapter-37"/>
+    <itemref idref="chapter-38"/>
+    <itemref idref="chapter-39"/>
+    <itemref idref="chapter-40"/>
+    <itemref idref="chapter-41"/>
+    <itemref idref="chapter-42"/>
+    <itemref idref="chapter-43"/>
+    <itemref idref="chapter-44"/>
+    <itemref idref="chapter-45"/>
+    <itemref idref="chapter-46"/>
+    <itemref idref="chapter-47"/>
+    <itemref idref="chapter-48"/>
+    <itemref idref="chapter-49"/>
+    <itemref idref="chapter-50"/>
+    <itemref idref="chapter-51"/>
+    <itemref idref="chapter-52"/>
+    <itemref idref="chapter-53"/>
+    <itemref idref="chapter-54"/>
+    <itemref idref="chapter-55"/>
+    <itemref idref="chapter-56"/>
+    <itemref idref="chapter-57"/>
+    <itemref idref="chapter-58"/>
+    <itemref idref="chapter-59"/>
+    <itemref idref="chapter-60"/>
+    <itemref idref="chapter-61"/>
+    <itemref idref="chapter-62"/>
+    <itemref idref="chapter-63"/>
+    <itemref idref="chapter-64"/>
+    <itemref idref="chapter-65"/>
+    <itemref idref="chapter-66"/>
+    <itemref idref="chapter-67"/>
+    <itemref idref="chapter-68"/>
+    <itemref idref="chapter-69"/>
+    <itemref idref="chapter-70"/>
+    <itemref idref="chapter-71"/>
+    <itemref idref="chapter-72"/>
+    <itemref idref="chapter-73"/>
+    <itemref idref="chapter-74"/>
+    <itemref idref="chapter-75"/>
+    <itemref idref="chapter-76"/>
+    <itemref idref="chapter-77"/>
+    <itemref idref="chapter-78"/>
+    <itemref idref="chapter-79"/>
+    <itemref idref="chapter-80"/>
+    <itemref idref="chapter-81"/>
+    <itemref idref="chapter-82"/>
+    <itemref idref="chapter-83"/>
+    <itemref idref="chapter-84"/>
+    <itemref idref="chapter-85"/>
+    <itemref idref="chapter-86"/>
+    <itemref idref="chapter-87"/>
+    <itemref idref="chapter-88"/>
+    <itemref idref="chapter-89"/>
+    <itemref idref="chapter-90"/>
+    <itemref idref="chapter-91"/>
+    <itemref idref="chapter-92"/>
+    <itemref idref="chapter-93"/>
+    <itemref idref="chapter-94"/>
+    <itemref idref="chapter-95"/>
+    <itemref idref="chapter-96"/>
+    <itemref idref="chapter-97"/>
+    <itemref idref="chapter-98"/>
+    <itemref idref="chapter-99"/>
+    <itemref idref="chapter-100"/>
+    <itemref idref="chapter-101"/>
+    <itemref idref="chapter-102"/>
+    <itemref idref="chapter-103"/>
+  </spine>
+</package>
