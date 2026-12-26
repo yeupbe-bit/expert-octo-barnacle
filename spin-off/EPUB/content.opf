@@ -141,6 +141,7 @@ Special spinoff for Return of the Mount Hua Sect, translated by Ellie (maehwasup
     <item id="chapter-101" href="text/chapter-101.xhtml" media-type="application/xhtml+xml"/>
     <item id="chapter-102" href="text/chapter-102.xhtml" media-type="application/xhtml+xml"/>
     <item id="chapter-103" href="text/chapter-103.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-104" href="text/chapter-104.xhtml" media-type="application/xhtml+xml"/>
   </manifest>
   <spine toc="ncx">
     <itemref idref="glossary"/>
@@ -247,5 +248,6 @@ Special spinoff for Return of the Mount Hua Sect, translated by Ellie (maehwasup
     <itemref idref="chapter-101"/>
     <itemref idref="chapter-102"/>
     <itemref idref="chapter-103"/>
+    <itemref idref="chapter-104"/>
   </spine>
 </package>

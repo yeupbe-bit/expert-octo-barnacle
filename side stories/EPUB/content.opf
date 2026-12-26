@@ -39,10 +39,18 @@ Side stories for Return of the Mount Hua Sect, translated by Ellie (maehwasup.co
     <item id="glossary" href="text/glossary.xhtml" media-type="application/xhtml+xml"/>
     <item id="chung-myungs-birthday-1" href="text/chung-myungs-birthday-1.xhtml" media-type="application/xhtml+xml"/>
     <item id="diary-1" href="text/diary-1.xhtml" media-type="application/xhtml+xml"/>
+    <item id="diary-2" href="text/diary-2.xhtml" media-type="application/xhtml+xml"/>
+    <item id="diary-3" href="text/diary-3.xhtml" media-type="application/xhtml+xml"/>
     <item id="encounter-1" href="text/encounter-1.xhtml" media-type="application/xhtml+xml"/>
+    <item id="encounter-2" href="text/encounter-2.xhtml" media-type="application/xhtml+xml"/>
+    <item id="encounter-3" href="text/encounter-3.xhtml" media-type="application/xhtml+xml"/>
+    <item id="encounter-4" href="text/encounter-4.xhtml" media-type="application/xhtml+xml"/>
     <item id="journey-outside-1" href="text/journey-outside-1.xhtml" media-type="application/xhtml+xml"/>
     <item id="leaving-home-1" href="text/leaving-home-1.xhtml" media-type="application/xhtml+xml"/>
     <item id="longing-for-blossoms-1" href="text/longing-for-blossoms-1.xhtml" media-type="application/xhtml+xml"/>
+    <item id="longing-for-blossoms-2" href="text/longing-for-blossoms-2.xhtml" media-type="application/xhtml+xml"/>
+    <item id="longing-for-blossoms-3" href="text/longing-for-blossoms-3.xhtml" media-type="application/xhtml+xml"/>
+    <item id="longing-for-blossoms-4" href="text/longing-for-blossoms-4.xhtml" media-type="application/xhtml+xml"/>
     <item id="someones-story-1" href="text/someones-story-1.xhtml" media-type="application/xhtml+xml"/>
     <item id="someones-story-2" href="text/someones-story-2.xhtml" media-type="application/xhtml+xml"/>
     <item id="someones-story-3" href="text/someones-story-3.xhtml" media-type="application/xhtml+xml"/>
@@ -53,10 +61,18 @@ Side stories for Return of the Mount Hua Sect, translated by Ellie (maehwasup.co
     <itemref idref="glossary"/>
     <itemref idref="chung-myungs-birthday-1"/>
     <itemref idref="diary-1"/>
+    <itemref idref="diary-2"/>
+    <itemref idref="diary-3"/>
     <itemref idref="encounter-1"/>
+    <itemref idref="encounter-2"/>
+    <itemref idref="encounter-3"/>
+    <itemref idref="encounter-4"/>
     <itemref idref="journey-outside-1"/>
     <itemref idref="leaving-home-1"/>
     <itemref idref="longing-for-blossoms-1"/>
+    <itemref idref="longing-for-blossoms-2"/>
+    <itemref idref="longing-for-blossoms-3"/>
+    <itemref idref="longing-for-blossoms-4"/>
     <itemref idref="someones-story-1"/>
     <itemref idref="someones-story-2"/>
     <itemref idref="someones-story-3"/>
